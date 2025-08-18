@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form</title>
+    <link rel="stylesheet" href="./index.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header>Welcome to our site</header>
+    <main>
+      <h1>Contact Us</h1>
+      <div>
+        <form id="contactForm">
+          <div>
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" 
+                pattern="[A-Za-z\s]+" 
+                title="Name should contain only alphabets" 
+                required />
+          </div>
+          <div>
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required />
+          </div>
+          <div>
+          <label for="phone">Mobile Number</label>
+          <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" maxlength="10" required />
+          </div>
+          <div>
+            <label for="message">Message</label>
+            <textarea id="message" name="message" required></textarea>
+          </div>
+          <div>
+            <button type="submit">Submit</button>
+          </div>
+        </form>
+      </div>
+
+      <div id="output"></div>
+    </main>
+
+    <footer>&copy; 2025 varsha's website</footer>
+    <script src="./index.js"></script>
+  </body>
+</html>
